@@ -7,10 +7,10 @@
   extraPkgs ? [ ],
 }:
 let
-  version = "7.1.3";
+  version = "8.0.0";
   src = fetchzip {
     url = "https://product-downloads.atlassian.com/software/bitbucket/pipelines/atlassian-bitbucket-pipelines-runner-${version}.tar.gz";
-    hash = "sha256-SdZHrFZZ0R7D2/TvG4bCn3G/++RRkTRyDrMkuXvrT0o=";
+    hash = "sha256-Ce6Gsy7wCp9mfJtIfl5RKI7LgfyMxRmVS66ThWNigco=";
     stripRoot = false;
   };
   # the clone script that the runner generates executes a command of the form
